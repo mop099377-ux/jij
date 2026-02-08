@@ -1,0 +1,7 @@
+{
+  "name": "Oishii AI: Anime Kitchen",
+  "description": "A beautiful, anime-themed AI recipe assistant featuring live-style visuals and expert culinary guidance powered by Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
